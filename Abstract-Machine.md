@@ -6,9 +6,7 @@ This machine has three parts.
 2. An unlimited stack of 64-bit words.
 3. A large, contiguous array of 64-bit words called "the heap". The heap is where the machine stores instances of its only data type: vectors.
 
-The 64-bits words are modelled very indirectly in our Python implementation. Instead of using actual 64-bit values, we instead use Python objects: Data, Pointer and Key. 
+Words are either data values or pointer values and it is assumed that you can always tell the difference between the two. In this tutorial implementation we cheat by using a Python class (`Word`) to represent them. But in a practical implementation it might be by reserving a low-order bit.
 
-- Data objects in this program are simple integers. In a more elaborate system they would represent any non-pointer data such as the characters of a string.
-- Pointers represent 64-bit pointers.
-- Key objects in this program represent the run-time type of an object. In a practical system they might be either pointers or data. In our system they don't really play much of a role, so we don't care.
+Vectors are simply a sequence of words in the heap with the following format: _N_, _Word1_, _Word2_, ... _WordN_.
 
