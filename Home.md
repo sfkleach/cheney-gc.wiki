@@ -1,1 +1,1 @@
-This is a tutorial implementation of [Cheney's algorithm](https://en.wikipedia.org/wiki/Cheney%27s_algorithm) for automatic garbage collection. It uses a [stripped down abstract machine](AbstractMachine) to illustrate it.
+This is a tutorial implementation of [Cheney's algorithm](https://en.wikipedia.org/wiki/Cheney%27s_algorithm) for automatic garbage collection. It uses a [stripped down abstract machine](Abstract-Machine) to illustrate it.
