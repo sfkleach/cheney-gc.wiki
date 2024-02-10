@@ -19,6 +19,7 @@ python cheney.py --scenario=NUMBER
 
 # Useful links
 
+* Google Slides presentation - https://docs.google.com/presentation/d/1Yf1IiNJShmSa6EiYTbCuC4OT0VfbHghJaW-wTg5rf6o
 * My GitHub repo for the demo - https://github.com/sfkleach/cheney-gc
 * Wikipedia page - https://en.wikipedia.org/wiki/Cheney%27s_algorithm
 * Original ACM article - https://dl.acm.org/doi/pdf/10.1145/362790.362798
