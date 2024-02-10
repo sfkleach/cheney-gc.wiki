@@ -1,5 +1,22 @@
 This is a tutorial implementation of [Cheney's algorithm](https://en.wikipedia.org/wiki/Cheney%27s_algorithm) for automatic garbage collection. It uses a [stripped down abstract machine](Abstract-Machine) to illustrate it.
 
+# To run the demo
+
+Clone the code locally. Although this project is managed using Poetry, that's only for development scripts, so you can ignore that for doing simple experiments.
+
+At the command-line run:
+
+```sh
+python cheney.py --list
+```
+
+This command will list all the scenarios that are available. To understand what each scenario does, take a look at the comments in cheny.py. Then to run a particular scenario try this:
+
+```sh
+python cheney.py --scenario=NUMBER
+```
+
+
 # Useful links
 
 * My GitHub repo for the demo - https://github.com/sfkleach/cheney-gc
