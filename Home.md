@@ -10,7 +10,7 @@ At the command-line run:
 python cheney.py --list
 ```
 
-This command will list all the scenarios that are available. To understand what each scenario does, take a look at the comments in cheny.py. Then to run a particular scenario try this:
+This command will list all the scenarios that are available. To understand what each scenario does, take a look at the comments in [cheny.py](/sfkleach/cheney-gc/blob/main/cheney.py). Then to run a particular scenario try this:
 
 ```sh
 python cheney.py --scenario=NUMBER
