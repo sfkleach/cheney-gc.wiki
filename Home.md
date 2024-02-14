@@ -23,3 +23,8 @@ python cheney.py --scenario=NUMBER
 * My GitHub repo for the demo - https://github.com/sfkleach/cheney-gc
 * Wikipedia page - https://en.wikipedia.org/wiki/Cheney%27s_algorithm
 * Original ACM article - https://dl.acm.org/doi/pdf/10.1145/362790.362798
+
+# Further reading
+
+* "Garbage Collection: Algorithms for Automatic Dynamic Memory Management" by Richard Jones and Rafael Lins. 1996
+* "The Garbage Collection Handbook" by Richard Jones. Not read this one but it is more up to date.
